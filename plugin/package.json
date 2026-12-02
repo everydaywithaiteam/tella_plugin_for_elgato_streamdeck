@@ -1,0 +1,23 @@
+{
+  "name": "tella-recorder-streamdeck",
+  "version": "1.0.3",
+  "private": true,
+  "type": "module",
+  "description": "Stream Deck plugin: Tella Start/Stop and Pause/Resume with live state",
+  "scripts": {
+    "icons": "python3 scripts/make_icons.py",
+    "helper": "bash scripts/build_helper.sh",
+    "build": "esbuild src/plugin.js --bundle --platform=node --target=node20 --format=esm --outfile=com.local.tellarecorder.sdPlugin/bin/plugin.js --banner:js=\"import { createRequire as __cr } from 'node:module'; const require = __cr(import.meta.url);\"",
+    "test": "node --test test/",
+    "pack": "npm run helper && npm run build && streamdeck validate com.local.tellarecorder.sdPlugin && streamdeck pack com.local.tellarecorder.sdPlugin --output dist --force",
+    "smoke": "node scripts/smoke.mjs",
+    "live": "node test/live.mjs"
+  },
+  "dependencies": {
+    "@elgato/streamdeck": "^2.1.2"
+  },
+  "devDependencies": {
+    "@elgato/cli": "^1.10.6",
+    "esbuild": "^0.28.2"
+  }
+}

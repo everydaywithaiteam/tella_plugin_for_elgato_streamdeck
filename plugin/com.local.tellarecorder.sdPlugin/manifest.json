@@ -1,0 +1,68 @@
+{
+  "$schema": "https://schemas.elgato.com/streamdeck/plugins/manifest.json",
+  "UUID": "com.local.tellarecorder",
+  "Name": "Tella Recorder",
+  "Version": "1.0.3.0",
+  "Author": "Local",
+  "Description": "Start/Stop and Pause/Resume Tella recordings in the background, with keys that follow Tella's live recording state.",
+  "Category": "Tella Recorder",
+  "CategoryIcon": "imgs/plugin/category",
+  "Icon": "imgs/plugin/marketplace",
+  "CodePath": "bin/plugin.js",
+  "SDKVersion": 2,
+  "Software": {
+    "MinimumVersion": "6.5"
+  },
+  "OS": [
+    {
+      "Platform": "mac",
+      "MinimumVersion": "12"
+    }
+  ],
+  "Nodejs": {
+    "Version": "20",
+    "Debug": "disabled"
+  },
+  "Actions": [
+    {
+      "UUID": "com.local.tellarecorder.startstop",
+      "Name": "Start / Stop",
+      "Tooltip": "Start or stop a Tella recording (sends ⌃⌥R in the background).",
+      "Icon": "imgs/actions/startstop-list",
+      "Controllers": [
+        "Keypad"
+      ],
+      "DisableAutomaticStates": true,
+      "SupportedInMultiActions": false,
+      "States": [
+        {
+          "Image": "imgs/actions/startstop-idle",
+          "Title": "Record",
+          "TitleAlignment": "bottom",
+          "FontSize": 12,
+          "ShowTitle": true
+        }
+      ]
+    },
+    {
+      "UUID": "com.local.tellarecorder.pauseresume",
+      "Name": "Pause / Resume",
+      "Tooltip": "Pause or resume a Tella recording (sends ⌃⌥P in the background).",
+      "Icon": "imgs/actions/pauseresume-list",
+      "Controllers": [
+        "Keypad"
+      ],
+      "DisableAutomaticStates": true,
+      "SupportedInMultiActions": false,
+      "States": [
+        {
+          "Image": "imgs/actions/pauseresume-disabled",
+          "Title": "Pause",
+          "TitleAlignment": "bottom",
+          "FontSize": 12,
+          "ShowTitle": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+.DS_Store
+node_modules/
+# local Stream Deck profile backups (personal)
+profile_backup_*/
+# build output
+plugin/dist/
+plugin/logs/
+plugin/com.local.tellarecorder.sdPlugin/bin/
+plugin/com.local.tellarecorder.sdPlugin/logs/
+# compiled probe tools
+probe/axdump
+probe/axpress
+probe/tellastate
