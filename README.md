@@ -30,7 +30,7 @@ Tella's global shortcuts must be the defaults: **⌃⌥R** to start/stop and **�
 
 ## Install
 
-1. Download [`release/TellaRecorder.streamDeckPlugin`](release/TellaRecorder.streamDeckPlugin) and double-click it. In Stream Deck, click **Install**.
+1. Download **TellaRecorder.streamDeckPlugin** from the [latest release](https://github.com/everydaywithaiteam/tella_plugin_for_elgato_streamdeck/releases/latest) (a copy is also in [`release/`](release/)) and double-click it. In Stream Deck, click **Install**.
 2. Turn on Accessibility for Stream Deck: **System Settings → Privacy & Security → Accessibility → Elgato Stream Deck**. The plugin needs it to send Tella's shortcuts and to read Tella's state (see [Permissions](#permissions)). If it's missing, the keys turn grey, and the first press opens the macOS prompt.
 3. In Stream Deck, open the **Tella Recorder** category and drag **Start / Stop** and **Pause / Resume** onto two keys.
 4. Leave the key **Title** fields empty. The plugin sets short, state-aware labels, and a title you type replaces them.
@@ -131,3 +131,7 @@ docs/                                    state detection, architecture, testing,
 - **Countdown taps**: a press during the countdown or while Tella is finishing a recording is refused (⚠), because the shortcut's effect at those moments hasn't been verified.
 
 See [CHANGELOG.md](CHANGELOG.md) for version history.
+
+## License
+
+[MIT](LICENSE) © 2026 Everyday With AI. You're free to use, modify and share it. Issues and pull requests are welcome.

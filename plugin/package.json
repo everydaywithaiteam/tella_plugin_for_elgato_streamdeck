@@ -19,5 +19,10 @@
   "devDependencies": {
     "@elgato/cli": "^1.10.6",
     "esbuild": "^0.28.2"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/everydaywithaiteam/tella_plugin_for_elgato_streamdeck.git"
   }
 }
